@@ -1,0 +1,18 @@
+{
+  "name": "playlist-to-metal-prompts",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Convert authorized Spotify playlist metadata into original, Suno-ready metal prompt briefs.",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node build.mjs && node core.test.mjs"
+  },
+  "bin": {
+    "playlist-to-metal": "cli.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}

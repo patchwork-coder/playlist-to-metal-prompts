@@ -1,0 +1,17 @@
+{
+  "name": "Authorized demo playlist",
+  "tracks": [
+    {
+      "title": "Glass Horizon",
+      "artists": ["Example Artist"],
+      "album": "Demo Album",
+      "genres": ["synthwave"],
+      "tempoBpm": 128
+    },
+    {
+      "title": "Signal Through Stone",
+      "artists": ["Example Artist 2"],
+      "genres": ["alternative rock"]
+    }
+  ]
+}

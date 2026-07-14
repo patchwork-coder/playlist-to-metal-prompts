@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "playlistName": "Authorized demo playlist",
+  "generatedAt": "2026-07-14T18:25:31.070Z",
+  "prompts": [
+    {
+      "sourceTitle": "Glass Horizon",
+      "sourceArtists": [
+        "Example Artist"
+      ],
+      "stylePrompt": "heavy metal with galloping riffs, harmonized leads, and a strong hook; around 128 BPM; original composition; broadcast-friendly arrangement; no sampled melody or copied lyrics. Subtle reference cues: synthwave.",
+      "lyricBrief": "Write completely original English lyrics inspired only by the abstract idea suggested by the title “Glass Horizon”. Use two verses, a memorable chorus, and a short bridge. Do not quote, paraphrase, or imitate any existing lyrics, melody, or artist-specific vocal identity.",
+      "copyrightNote": "Uses metadata as a high-level seed only. No lyrics, audio, melody, or copyrighted text is copied."
+    },
+    {
+      "sourceTitle": "Signal Through Stone",
+      "sourceArtists": [
+        "Example Artist 2"
+      ],
+      "stylePrompt": "progressive metal with shifting dynamics and precise drums; a driving mid-tempo pulse; original composition; broadcast-friendly arrangement; no sampled melody or copied lyrics. Subtle reference cues: alternative rock.",
+      "lyricBrief": "Write completely original English lyrics inspired only by the abstract idea suggested by the title “Signal Through Stone”. Use two verses, a memorable chorus, and a short bridge. Do not quote, paraphrase, or imitate any existing lyrics, melody, or artist-specific vocal identity.",
+      "copyrightNote": "Uses metadata as a high-level seed only. No lyrics, audio, melody, or copyrighted text is copied."
+    }
+  ]
+}
